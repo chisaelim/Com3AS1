@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class Com3as1Application {
 
-	public static void main(String[] args) {
-		SpringApplication.run(Com3as1Application.class, args);
+	public static void main(String[] argss) {
+		SpringApplication.run(Com3as1Application.class, argss);
 	}
 
 }
